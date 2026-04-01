@@ -1,0 +1,23 @@
+# Swift / SPM
+.build/
+*.o
+*.d
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+*.resolved
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# App bundle (built output)
+*.app
+
+# Claude Code
+.claude/
+CLAUDE.md
